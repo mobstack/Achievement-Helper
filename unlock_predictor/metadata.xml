@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata>
+    <name>Achievement Helper</name>
+    <directory>unlock_predictor</directory>
+    <id>3862587034</id>
+    <description>[h1]Achievement Helper[/h1]
+Which achievements are you still missing, and how do you get them? Press [b]U[/b] in a run to find out.
+
+[h2]Five tabs[/h2]
+[list]
+[*][b]This run:[/b] what your character can still unlock right now, with time left for Boss Rush and Hush.
+[*][b]All:[/b] all 640 achievements, each with a short explanation of how to get it. Ones it knows you have are hidden.
+[*][b]Boss guide:[/b] how to reach every boss, including Mother, The Beast and the tainted characters.
+[*][b]Easy next:[/b] the easiest ones to go for.
+[*][b]Help:[/b] explains every button and sign.
+[/list]
+
+[h2]While you play[/h2]
+[list]
+[*]Pin an achievement with Space and it stays on your screen.
+[*]Counters for many of them, like &quot;Guppy items 2/3&quot;.
+[*]A &quot;So close!&quot; message when you are one step away.
+[*]A short reminder at the start of each floor.
+[/list]
+
+[h2]What does the ? mean?[/h2]
+The game only tells mods if items, trinkets, cards and pills are unlocked. For other things, like characters and co-op babies, you may see a ?. If you already have it, press E to hide it. Press Q twice to hide every ? in the group. The mod remembers this.
+
+[h2]Good to know[/h2]
+[list]
+[*]Browsing all tabs needs a room without enemies.
+[*]Works without other mods. With Mod Config Menu you can turn parts off.
+[*]With REPENTOGON installed there are no ? marks, and you also see lifetime counters.
+[/list]
+
+Is an explanation wrong or out of date? Leave a comment.
+
+For Repentance and Repentance+.</description>
+    <version>1.1</version>
+    <visibility>Public</visibility>
+    <tag id="Lua"/>
+    <tag id="Tweaks"/>
+</metadata>
